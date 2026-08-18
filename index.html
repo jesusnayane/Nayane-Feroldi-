@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>História do Brownie</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #d9f2ff;
+            text-align: center;
+            margin: 20px;
+        }
+
+        h1{
+            color: rgb(0, 0, 0);
+        }
+
+        img{
+            width: 500px;
+            border: 2px solid black;
+        }
+
+        .conteudo{
+            background-color: white;
+            padding: 20px;
+            width: 80%;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        p{
+            text-align: justify;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="conteudo">
+
+        <h1>História do Brownie</h1>
+        <p>Nayane Feroldi</p>
+
+        <img src="receitas-de-brownie.webp" alt="Brownie">
+
+        <p>
+            O brownie é uma sobremesa de chocolate muito popular em diversos
+            países. Ele possui uma textura que pode ser mais cremosa e úmida
+            por dentro, com uma superfície levemente crocante. É normalmente
+            preparado com chocolate ou cacau, farinha, açúcar, ovos e manteiga.
+        </p>
+
+        <p>
+            A origem do brownie está relacionada aos Estados Unidos, onde a
+            receita começou a aparecer no final do século XIX. Existem
+            diferentes histórias sobre sua criação, mas não há uma explicação
+            única e totalmente confirmada sobre como a primeira receita surgiu.
+        </p>
+
+        <p>
+            Com o passar dos anos, o brownie ganhou diferentes versões. Algumas
+            receitas passaram a incluir castanhas, nozes, gotas de chocolate,
+            doce de leite, frutas e outros ingredientes. A sobremesa também se
+            tornou muito comum em padarias, restaurantes e nas cozinhas de
+            muitas famílias.
+        </p>
+
+        <p>
+            Atualmente, o brownie é conhecido mundialmente e pode ser servido
+            sozinho ou acompanhado de sorvete, caldas e frutas. Sua combinação
+            de chocolate e textura macia fez com que se tornasse uma das
+            sobremesas mais apreciadas por pessoas de diferentes idades.
+        </p>
+
+    </div>
+
+    <br>
+
+    <button onclick="curtir()">
+        ❤️ <span id="likes">0</span>
+    </button>
+
+    <button onclick="gostar()">
+        👍 <span id="gostei">0</span>
+    </button>
+
+    <script>
+        let likes = 0;
+        let gostei = 0;
+
+        let curtiu = false;
+        let gostou = false;
+
+        function curtir() {
+            if (curtiu) {
+                likes--;
+                curtiu = false;
+            } else {
+                likes++;
+                curtiu = true;
+            }
+            document.getElementById("likes").textContent = likes;
+        }
+
+        function gostar() {
+            if (gostou) {
+                gostei--;
+                gostou = false;
+            } else {
+                gostei++;
+                gostou = true;
+            }
+            document.getElementById("gostei").textContent = gostei;
+        }
+    </script>
+
+</body>
+</html>
